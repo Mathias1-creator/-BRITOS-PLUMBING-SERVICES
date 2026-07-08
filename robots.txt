@@ -1,0 +1,8 @@
+# Note: on a GitHub Pages *project* site this file is served under the
+# /-BRITOS-PLUMBING-SERVICES/ subpath, where crawlers do not read robots.txt.
+# It becomes effective automatically if the site moves to a custom domain.
+# Until then, submit sitemap.xml directly in Google Search Console.
+User-agent: *
+Allow: /
+
+Sitemap: https://mathias1-creator.github.io/-BRITOS-PLUMBING-SERVICES/sitemap.xml
